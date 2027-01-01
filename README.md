@@ -39,9 +39,7 @@ Python, pandas, matplotlib, VS Code (Jupyter notebook)
 
 Overall average review: 4.16. Bad reviews: 12.8% of orders.
 
-![Average review score by delivery delay](outputs/avg_review_by_delay.png)
 
-![Late delivery rate by state](outputs/late_pct_by_state.png)
 
 ## Conclusions
 1. **Late delivery is strongly linked to bad reviews.** Late orders are 6.7% of orders but 32.4% of all bad reviews (3,982 of 12,272).
