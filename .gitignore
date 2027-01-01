@@ -1,0 +1,7 @@
+data/
+.venv/
+outputs/analysis_table.csv
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
