@@ -2,7 +2,7 @@
 
 ## Business problem
 Olist is a Brazilian online marketplace that connects small sellers with customers. Late deliveries tend to produce bad reviews, and bad reviews hurt sales. This project answers three questions:
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
 
 1. Where do delivery delays happen?
 2. How strongly do they affect review scores?
@@ -91,3 +91,4 @@ olist-project/
 ├── README.md
 └── .gitignore
 ```
+dataset can be downloaded from : https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
